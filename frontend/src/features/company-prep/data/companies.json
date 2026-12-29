@@ -1,0 +1,1943 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "Google India",
+      "logo": "https://img.logo.dev/google.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Google India is the Indian subsidiary of Google LLC, offering cutting-edge technology solutions, cloud services, and innovative products. Known for excellent work culture and challenging technical problems.",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Gurgaon",
+        "Mumbai"
+      ],
+      "companySize": "10,000+",
+      "founded": 2004,
+      "roles": [
+        {
+          "title": "Software Engineer (L3)",
+          "salaryRange": "₹29.5 - 35 LPA",
+          "averageSalary": 32,
+          "experience": "0-2 years",
+          "skills": [
+            "Data Structures",
+            "Algorithms",
+            "System Design",
+            "Java/Python/C++",
+            "Problem Solving"
+          ],
+          "responsibilities": [
+            "Design and develop scalable software solutions",
+            "Write clean, maintainable code",
+            "Collaborate with cross-functional teams",
+            "Participate in code reviews"
+          ]
+        },
+        {
+          "title": "Software Engineer (L4)",
+          "salaryRange": "₹52.6 - 87.8 LPA",
+          "averageSalary": 71.8,
+          "experience": "3-5 years",
+          "skills": [
+            "Advanced System Design",
+            "Leadership",
+            "Architecture",
+            "Scalability",
+            "Mentoring"
+          ],
+          "responsibilities": [
+            "Lead technical projects",
+            "Design complex distributed systems",
+            "Mentor junior engineers",
+            "Drive technical excellence"
+          ]
+        },
+        {
+          "title": "Data Scientist",
+          "salaryRange": "₹35 - 55 LPA",
+          "averageSalary": 45,
+          "experience": "2-4 years",
+          "skills": [
+            "Machine Learning",
+            "Python",
+            "TensorFlow",
+            "Statistics",
+            "Big Data",
+            "SQL"
+          ],
+          "responsibilities": [
+            "Build ML models for product features",
+            "Analyze large datasets",
+            "A/B testing and experimentation",
+            "Collaborate with product teams"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Recruiter Call / Resume Screen",
+        "Technical Phone Screen (1-2 rounds, often includes coding)",
+        "Virtual Onsite Interviews (4-5 rounds covering Coding, System Design, and Leadership/Behavioral)",
+        "Hiring Committee Review (decides on hire/no-hire)",
+        "Team Matching / Project Search (for some roles)",
+        "Senior Leader / VP Approval",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech from Tier-1 institutes",
+        "cgpa": "8.0+ CGPA",
+        "backlog": "No backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "BITS",
+          "IIIT"
+        ]
+      },
+      "difficulty": "Very Hard",
+      "selectionRatio": 0.02,
+      "workLifeBalance": 4.0,
+      "innovation": 4.9,
+      "growth": 4.8,
+      "glassdoorRating": 4.5,
+      "benefits": [
+        "Health Insurance",
+        "Stock Options",
+        "Free Meals",
+        "Gym",
+        "Learning Budget",
+        "Flexible Hours"
+      ],
+      "culture": [
+        "Innovation-driven",
+        "Collaborative",
+        "Data-driven decisions",
+        "20% time for side projects"
+      ],
+      "interviewTips": [
+        "Master DSA - practice 200+ LeetCode problems",
+        "Understand Google's products deeply",
+        "Practice system design extensively",
+        "Prepare behavioral stories using STAR method",
+        "Show passion for solving complex problems"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Microsoft India",
+      "logo": "https://img.logo.dev/microsoft.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Microsoft India Development Center (MSIDC) is one of Microsoft's largest R&D centers outside headquarters, working on Azure, Office 365, Windows, and AI innovations.",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Noida",
+        "Pune"
+      ],
+      "companySize": "15,000+",
+      "founded": 1998,
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "salaryRange": "₹18 - 28 LPA",
+          "averageSalary": 23,
+          "experience": "0-2 years",
+          "skills": [
+            "C#/.NET",
+            "Azure",
+            "System Design",
+            "Algorithms",
+            "Cloud Computing"
+          ],
+          "responsibilities": [
+            "Develop features for Microsoft products",
+            "Write high-quality, testable code",
+            "Participate in agile development",
+            "Collaborate globally"
+          ]
+        },
+        {
+          "title": "Senior Software Engineer",
+          "salaryRange": "₹35 - 55 LPA",
+          "averageSalary": 45,
+          "experience": "3-6 years",
+          "skills": [
+            "Advanced .NET",
+            "Azure Services",
+            "Microservices",
+            "DevOps",
+            "Leadership"
+          ],
+          "responsibilities": [
+            "Architect scalable solutions",
+            "Lead feature development",
+            "Mentor team members",
+            "Drive technical decisions"
+          ]
+        },
+        {
+          "title": "Cloud Solution Architect",
+          "salaryRange": "₹42 - 70 LPA",
+          "averageSalary": 56,
+          "experience": "5-8 years",
+          "skills": [
+            "Azure",
+            "Cloud Architecture",
+            "DevOps",
+            "Kubernetes",
+            "Solution Design"
+          ],
+          "responsibilities": [
+            "Design cloud solutions for clients",
+            "Lead cloud migrations",
+            "Provide technical guidance",
+            "Pre-sales support"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Application Review / Recruiter Screen",
+        "Technical Phone Screen (1-2 rounds, often includes coding and system design fundamentals)",
+        "Virtual Onsite Loop (Typically 4-5 rounds: Coding, System Design, Behavioral, and Team/Culture Fit)",
+        "Hiring Manager Discussion (Can be part of the onsite loop)",
+        "As Appropriate Round (AAR) / Final Review",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech in CS/IT",
+        "cgpa": "7.5+ CGPA",
+        "backlog": "No active backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "BITS",
+          "Top Engineering colleges"
+        ]
+      },
+      "difficulty": "Hard",
+      "selectionRatio": 0.05,
+      "workLifeBalance": 4.2,
+      "innovation": 4.7,
+      "growth": 4.6,
+      "glassdoorRating": 4.4,
+      "benefits": [
+        "Health Insurance",
+        "Stock Purchase Plan",
+        "Parental Leave",
+        "Learning Resources",
+        "Gym"
+      ],
+      "culture": [
+        "Growth mindset",
+        "Inclusive",
+        "Collaborative",
+        "Customer-focused"
+      ],
+      "interviewTips": [
+        "Focus on DSA and system design",
+        "Understand Microsoft's cloud offerings",
+        "Prepare real-world examples",
+        "Show customer empathy",
+        "Practice coding on whiteboard"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Amazon India",
+      "logo": "https://img.logo.dev/amazon.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Amazon India is a major development center for Amazon's global operations, working on AWS, e-commerce platform, Alexa, and various customer-facing innovations.",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Chennai",
+        "Mumbai",
+        "Pune"
+      ],
+      "companySize": "40,000+",
+      "founded": 2013,
+      "roles": [
+        {
+          "title": "Software Development Engineer I (SDE I)",
+          "salaryRange": "₹21.2 - 29.9 LPA",
+          "averageSalary": 27.4,
+          "experience": "0-2 years",
+          "skills": [
+            "Java/Python/C++",
+            "DSA",
+            "AWS",
+            "Distributed Systems",
+            "OOP"
+          ],
+          "responsibilities": [
+            "Build scalable e-commerce features",
+            "Write efficient, maintainable code",
+            "Participate in on-call rotation",
+            "Collaborate with global teams"
+          ]
+        },
+        {
+          "title": "Software Development Engineer II (SDE II)",
+          "salaryRange": "₹38 - 60 LPA",
+          "averageSalary": 49,
+          "experience": "2-5 years",
+          "skills": [
+            "Advanced DSA",
+            "System Design",
+            "AWS Services",
+            "Leadership",
+            "Scalability"
+          ],
+          "responsibilities": [
+            "Design and own complex systems",
+            "Lead project execution",
+            "Mentor junior developers",
+            "Drive architectural decisions"
+          ]
+        },
+        {
+          "title": "Data Scientist",
+          "salaryRange": "₹30 - 50 LPA",
+          "averageSalary": 40,
+          "experience": "2-4 years",
+          "skills": [
+            "ML/AI",
+            "Python",
+            "AWS SageMaker",
+            "Statistics",
+            "Deep Learning"
+          ],
+          "responsibilities": [
+            "Build recommendation systems",
+            "Develop ML models for forecasting",
+            "A/B testing and experimentation",
+            "Optimize customer experience"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Assessment (OA1, OA2, OA3 - Work Style Assessment)",
+        "Technical Phone Screen (1-2 rounds)",
+        "Virtual Onsite (4-5 rounds including Bar Raiser)",
+        "Hiring Committee Review",
+        "Offer with Team Matching"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech from premier institutes",
+        "cgpa": "7.5+ CGPA",
+        "backlog": "No backlogs preferred",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "BITS",
+          "IIIT"
+        ]
+      },
+      "difficulty": "Hard",
+      "selectionRatio": 0.04,
+      "workLifeBalance": 3.2,
+      "innovation": 4.6,
+      "growth": 4.7,
+      "glassdoorRating": 3.8,
+      "benefits": [
+        "Health Insurance",
+        "RSUs",
+        "Sign-on Bonus",
+        "Relocation",
+        "Employee Discounts",
+        "Career Choice",
+        "Employee Assistance Program",
+        "Transit Benefits"
+      ],
+      "culture": [
+        "Customer obsession",
+        "Ownership",
+        "High bar",
+        "Deliver results",
+        "Bias for Action",
+        "Frugality",
+        "Earn Trust"
+      ],
+      "interviewTips": [
+        "Know Amazon's Leadership Principles",
+        "Practice system design problems",
+        "Strong DSA foundation required",
+        "Prepare STAR method stories",
+        "Focus on scalability discussions"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Meta (Facebook) India",
+      "logo": "https://img.logo.dev/meta.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Meta India focuses on building products for billions globally including Facebook, Instagram, WhatsApp, and cutting-edge AR/VR technologies.",
+      "locations": [
+        "Bangalore",
+        "Gurgaon",
+        "Hyderabad"
+      ],
+      "companySize": "5,000+",
+      "founded": 2010,
+      "roles": [
+        {
+          "title": "Software Engineer (E3)",
+          "salaryRange": "₹33.2 - 45 LPA",
+          "averageSalary": 39,
+          "experience": "0-2 years",
+          "skills": [
+            "React",
+            "Python",
+            "System Design",
+            "GraphQL",
+            "Mobile Development"
+          ],
+          "responsibilities": [
+            "Build features for Meta platforms",
+            "Optimize performance at scale",
+            "Collaborate across teams",
+            "Ship quality code rapidly"
+          ]
+        },
+        {
+          "title": "Software Engineer (E4)",
+          "salaryRange": "₹55 - 90 LPA",
+          "averageSalary": 72,
+          "experience": "3-5 years",
+          "skills": [
+            "Advanced React",
+            "Backend Systems",
+            "Infrastructure",
+            "ML",
+            "Leadership"
+          ],
+          "responsibilities": [
+            "Lead major product initiatives",
+            "Design distributed systems",
+            "Mentor engineers",
+            "Drive technical strategy"
+          ]
+        },
+        {
+          "title": "Data Scientist",
+          "salaryRange": "₹40 - 70 LPA",
+          "averageSalary": 55,
+          "experience": "2-5 years",
+          "skills": [
+            "Python",
+            "SQL",
+            "Causal Inference",
+            "A/B Testing",
+            "ML",
+            "Statistics"
+          ],
+          "responsibilities": [
+            "Drive product decisions with data",
+            "Build experimentation frameworks",
+            "Analyze user behavior",
+            "Collaborate with PM and Eng"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Recruiter Screen",
+        "Phone Screen (Coding)",
+        "Virtual Onsite (4-5 rounds)",
+        "Hiring Committee",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech from top colleges",
+        "cgpa": "8.0+ CGPA",
+        "backlog": "No backlogs",
+        "preferredColleges": [
+          "IIT",
+          "BITS",
+          "Top NIT",
+          "IIIT"
+        ]
+      },
+      "difficulty": "Very Hard",
+      "selectionRatio": 0.03,
+      "workLifeBalance": 4.0,
+      "innovation": 4.8,
+      "growth": 4.7,
+      "glassdoorRating": 4.3,
+      "benefits": [
+        "Health Insurance",
+        "RSUs",
+        "Free Food",
+        "Wellness",
+        "Learning Budget",
+        "WFH Options"
+      ],
+      "culture": [
+        "Move fast",
+        "Bold",
+        "Focus on impact",
+        "Be open"
+      ],
+      "interviewTips": [
+        "Master system design at scale",
+        "Strong coding fundamentals",
+        "Understand Meta's products",
+        "Practice behavioral questions",
+        "Show impact-driven mindset"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Adobe India",
+      "logo": "https://img.logo.dev/adobe.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Adobe India is a major innovation hub developing creative cloud products, document cloud solutions, and experience cloud platforms used by millions worldwide.",
+      "locations": [
+        "Bangalore",
+        "Noida"
+      ],
+      "companySize": "6,000+",
+      "founded": 1998,
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "salaryRange": "₹16 - 24 LPA",
+          "averageSalary": 20,
+          "experience": "0-2 years",
+          "skills": [
+            "C++",
+            "Java",
+            "JavaScript",
+            "UI/UX",
+            "Algorithms"
+          ],
+          "responsibilities": [
+            "Develop creative software features",
+            "Optimize application performance",
+            "Work on cross-platform solutions",
+            "Collaborate with designers"
+          ]
+        },
+        {
+          "title": "Senior Computer Scientist",
+          "salaryRange": "₹32 - 52 LPA",
+          "averageSalary": 42,
+          "experience": "4-7 years",
+          "skills": [
+            "Advanced C++",
+            "Graphics Programming",
+            "Architecture",
+            "ML",
+            "Leadership"
+          ],
+          "responsibilities": [
+            "Lead product development",
+            "Design technical solutions",
+            "Research new technologies",
+            "Mentor team members"
+          ]
+        },
+        {
+          "title": "Machine Learning Engineer",
+          "salaryRange": "₹28 - 48 LPA",
+          "averageSalary": 38,
+          "experience": "3-5 years",
+          "skills": [
+            "Python",
+            "TensorFlow",
+            "Computer Vision",
+            "NLP",
+            "Deep Learning"
+          ],
+          "responsibilities": [
+            "Build AI features for products",
+            "Research ML algorithms",
+            "Deploy models at scale",
+            "Collaborate with research team"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Coding Test",
+        "Technical Phone Screen",
+        "Onsite Interviews (3-4 rounds)",
+        "Hiring Manager Round",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech/MCA",
+        "cgpa": "7.0+ CGPA",
+        "backlog": "No active backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "BITS",
+          "Top colleges"
+        ]
+      },
+      "difficulty": "Medium-Hard",
+      "selectionRatio": 0.08,
+      "workLifeBalance": 4.3,
+      "innovation": 4.6,
+      "growth": 4.4,
+      "glassdoorRating": 4.3,
+      "benefits": [
+        "Health Insurance",
+        "Stock Options",
+        "Gym",
+        "Learning Budget",
+        "Flexible Work"
+      ],
+      "culture": [
+        "Creative",
+        "Innovation-focused",
+        "Collaborative",
+        "Employee-centric"
+      ],
+      "interviewTips": [
+        "Strong C++ and DSA skills",
+        "Understand creative workflows",
+        "Graphics programming knowledge helps",
+        "Prepare portfolio if applicable",
+        "Show passion for Adobe products"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Flipkart",
+      "logo": "https://img.logo.dev/flipkart.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Flipkart is India's leading e-commerce platform, part of Walmart, known for innovation in supply chain, payments, and customer experience.",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Gurgaon"
+      ],
+      "companySize": "10,000+",
+      "founded": 2007,
+      "roles": [
+        {
+          "title": "Software Development Engineer",
+          "salaryRange": "₹15 - 22 LPA",
+          "averageSalary": 18.5,
+          "experience": "0-2 years",
+          "skills": [
+            "Java",
+            "Spring Boot",
+            "Microservices",
+            "DSA",
+            "REST APIs"
+          ],
+          "responsibilities": [
+            "Build e-commerce platform features",
+            "Develop scalable backend systems",
+            "Optimize application performance",
+            "Participate in agile ceremonies"
+          ]
+        },
+        {
+          "title": "Senior SDE",
+          "salaryRange": "₹28 - 45 LPA",
+          "averageSalary": 36.5,
+          "experience": "3-6 years",
+          "skills": [
+            "Advanced Java",
+            "System Design",
+            "Kafka",
+            "Redis",
+            "Distributed Systems"
+          ],
+          "responsibilities": [
+            "Design high-scale systems",
+            "Lead technical projects",
+            "Mentor junior engineers",
+            "Drive architectural decisions"
+          ]
+        },
+        {
+          "title": "Data Scientist",
+          "salaryRange": "₹22 - 38 LPA",
+          "averageSalary": 30,
+          "experience": "2-4 years",
+          "skills": [
+            "Python",
+            "ML",
+            "SQL",
+            "Big Data",
+            "Recommendation Systems"
+          ],
+          "responsibilities": [
+            "Build personalization engines",
+            "Develop demand forecasting models",
+            "A/B testing and analytics",
+            "Optimize search algorithms"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Coding Test",
+        "Technical Phone Interview",
+        "Face-to-face Interviews (2-3 rounds)",
+        "Hiring Manager Round",
+        "HR Discussion"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech from good colleges",
+        "cgpa": "7.0+ CGPA",
+        "backlog": "No active backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "BITS",
+          "IIIT",
+          "Tier-1/2 colleges"
+        ]
+      },
+      "difficulty": "Medium",
+      "selectionRatio": 0.12,
+      "workLifeBalance": 3.9,
+      "innovation": 4.3,
+      "growth": 4.5,
+      "glassdoorRating": 4.0,
+      "benefits": [
+        "Health Insurance",
+        "ESOPs",
+        "Meal Allowance",
+        "Gym",
+        "Learning Budget"
+      ],
+      "culture": [
+        "Fast-paced",
+        "Entrepreneurial",
+        "Data-driven",
+        "Customer-first"
+      ],
+      "interviewTips": [
+        "Strong DSA and problem-solving",
+        "Understand e-commerce challenges",
+        "Know about supply chain tech",
+        "Prepare system design for scale",
+        "Show ownership mindset"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Swiggy",
+      "logo": "https://img.logo.dev/swiggy.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Swiggy is India's largest food delivery and quick commerce platform, revolutionizing last-mile delivery with technology and logistics innovation.",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Gurgaon",
+        "Mumbai"
+      ],
+      "companySize": "5,000+",
+      "founded": 2014,
+      "roles": [
+        {
+          "title": "Software Development Engineer",
+          "salaryRange": "₹14 - 20 LPA",
+          "averageSalary": 17,
+          "experience": "0-2 years",
+          "skills": [
+            "Python",
+            "Java",
+            "Golang",
+            "DSA",
+            "Microservices"
+          ],
+          "responsibilities": [
+            "Build delivery platform features",
+            "Develop real-time systems",
+            "Optimize routing algorithms",
+            "Work on mobile backend"
+          ]
+        },
+        {
+          "title": "Senior SDE",
+          "salaryRange": "₹25 - 40 LPA",
+          "averageSalary": 32.5,
+          "experience": "3-6 years",
+          "skills": [
+            "System Design",
+            "Distributed Systems",
+            "Kafka",
+            "MongoDB",
+            "Leadership"
+          ],
+          "responsibilities": [
+            "Design scalable architecture",
+            "Lead product features",
+            "Mentor team members",
+            "Drive technical excellence"
+          ]
+        },
+        {
+          "title": "Data Scientist",
+          "salaryRange": "₹20 - 35 LPA",
+          "averageSalary": 27.5,
+          "experience": "2-5 years",
+          "skills": [
+            "ML",
+            "Python",
+            "Operations Research",
+            "Optimization",
+            "Forecasting"
+          ],
+          "responsibilities": [
+            "Build demand prediction models",
+            "Optimize delivery routing",
+            "Pricing and surge algorithms",
+            "Customer analytics"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Coding Assessment",
+        "Technical Phone Interview",
+        "Onsite Rounds (2-3)",
+        "Hiring Manager Discussion",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech",
+        "cgpa": "7.0+ CGPA",
+        "backlog": "No active backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "BITS",
+          "IIIT",
+          "Good engineering colleges"
+        ]
+      },
+      "difficulty": "Medium",
+      "selectionRatio": 0.10,
+      "workLifeBalance": 3.7,
+      "innovation": 4.4,
+      "growth": 4.6,
+      "glassdoorRating": 3.9,
+      "benefits": [
+        "Health Insurance",
+        "ESOPs",
+        "Food Credits",
+        "Gym",
+        "Learning Budget"
+      ],
+      "culture": [
+        "Fast-paced",
+        "Execution-focused",
+        "Innovation",
+        "Hustle"
+      ],
+      "interviewTips": [
+        "Strong DSA foundation",
+        "Understand logistics problems",
+        "System design for real-time systems",
+        "Show product thinking",
+        "Prepare for high-growth environment"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Zomato",
+      "logo": "https://img.logo.dev/zomato.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Zomato is a leading food delivery and restaurant discovery platform, leveraging technology to connect customers with restaurants and optimize delivery logistics.",
+      "locations": [
+        "Gurgaon",
+        "Bangalore",
+        "Mumbai"
+      ],
+      "companySize": "4,000+",
+      "founded": 2008,
+      "roles": [
+        {
+          "title": "Software Development Engineer",
+          "salaryRange": "₹13 - 19 LPA",
+          "averageSalary": 16,
+          "experience": "0-2 years",
+          "skills": [
+            "Java",
+            "Python",
+            "Node.js",
+            "React",
+            "DSA"
+          ],
+          "responsibilities": [
+            "Develop platform features",
+            "Build APIs and services",
+            "Optimize user experience",
+            "Work on mobile applications"
+          ]
+        },
+        {
+          "title": "Senior SDE",
+          "salaryRange": "₹24 - 38 LPA",
+          "averageSalary": 31,
+          "experience": "3-6 years",
+          "skills": [
+            "Microservices",
+            "System Design",
+            "Kubernetes",
+            "AWS",
+            "Leadership"
+          ],
+          "responsibilities": [
+            "Architect scalable solutions",
+            "Lead feature development",
+            "Drive technical decisions",
+            "Mentor engineers"
+          ]
+        },
+        {
+          "title": "Product Manager",
+          "salaryRange": "₹22 - 40 LPA",
+          "averageSalary": 31,
+          "experience": "3-5 years",
+          "skills": [
+            "Product Strategy",
+            "Analytics",
+            "User Research",
+            "A/B Testing",
+            "Roadmapping"
+          ],
+          "responsibilities": [
+            "Define product vision",
+            "Drive feature development",
+            "Analyze metrics and KPIs",
+            "Collaborate with stakeholders"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Assessment",
+        "Technical Interviews (2 rounds)",
+        "Hiring Manager Round",
+        "Cultural Fit Round",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech from recognized colleges",
+        "cgpa": "7.0+ CGPA",
+        "backlog": "No active backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "Top engineering colleges"
+        ]
+      },
+      "difficulty": "Medium",
+      "selectionRatio": 0.11,
+      "workLifeBalance": 3.8,
+      "innovation": 4.2,
+      "growth": 4.4,
+      "glassdoorRating": 3.8,
+      "benefits": [
+        "Health Insurance",
+        "ESOPs",
+        "Meal Benefits",
+        "Learning Budget",
+        "Flexible Work"
+      ],
+      "culture": [
+        "High ownership",
+        "Fast execution",
+        "Customer-centric",
+        "Innovative"
+      ],
+      "interviewTips": [
+        "Good DSA and coding skills",
+        "Understand food-tech ecosystem",
+        "Prepare for product discussions",
+        "Show metrics-driven thinking",
+        "Demonstrate ownership"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Paytm",
+      "logo": "https://img.logo.dev/paytm.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "Paytm is a major Indian digital payments and financial services company currently navigating regulatory challenges and business restructuring after RBI restrictions on Paytm Payments Bank.",
+      "locations": [
+        "Noida",
+        "Bangalore",
+        "Mumbai"
+      ],
+      "companySize": "5,000+",
+      "founded": 2010,
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "salaryRange": "₹12 - 18 LPA",
+          "averageSalary": 15,
+          "experience": "0-2 years",
+          "skills": [
+            "Java",
+            "Spring Boot",
+            "Microservices",
+            "SQL",
+            "DSA"
+          ],
+          "responsibilities": [
+            "Develop payment systems",
+            "Build secure applications",
+            "Integrate payment gateways",
+            "Ensure compliance"
+          ]
+        },
+        {
+          "title": "Senior Software Engineer",
+          "salaryRange": "₹22 - 35 LPA",
+          "averageSalary": 28.5,
+          "experience": "3-6 years",
+          "skills": [
+            "Advanced Java",
+            "System Design",
+            "Security",
+            "Distributed Systems",
+            "Leadership"
+          ],
+          "responsibilities": [
+            "Design payment architecture",
+            "Lead security implementations",
+            "Mentor team members",
+            "Drive technical roadmap"
+          ]
+        },
+        {
+          "title": "Data Analyst",
+          "salaryRange": "₹10 - 18 LPA",
+          "averageSalary": 14,
+          "experience": "1-3 years",
+          "skills": [
+            "SQL",
+            "Python",
+            "Tableau",
+            "Excel",
+            "Statistics"
+          ],
+          "responsibilities": [
+            "Analyze transaction data",
+            "Generate business insights",
+            "Build dashboards",
+            "Support decision-making"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Test",
+        "Technical Interviews (2-3 rounds)",
+        "Managerial Round",
+        "HR Round",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/B.E/MCA",
+        "cgpa": "6.5+ CGPA",
+        "backlog": "No active backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "Good colleges"
+        ]
+      },
+      "difficulty": "Medium",
+      "selectionRatio": 0.13,
+      "workLifeBalance": 2.9,
+      "innovation": 3.2,
+      "growth": 2.8,
+      "glassdoorRating": 2.9,
+      "benefits": [
+        "Health Insurance",
+        "ESOPs",
+        "Meal Coupons",
+        "Life Insurance",
+        "Learning"
+      ],
+      "culture": [
+        "Restructuring",
+        "Cost-focused",
+        "Compliance-heavy",
+        "Uncertain environment",
+        "Survival mindset"
+      ],
+      "interviewTips": [
+        "Strong Java and backend skills",
+        "Understand payment security",
+        "Knowledge of fintech domain",
+        "Prepare for system design",
+        "Show compliance awareness"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "PhonePe",
+      "logo": "https://img.logo.dev/phonepe.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Product Based",
+      "description": "PhonePe is India's leading digital payments platform with 400M+ users, offering UPI payments, financial services, and building the digital payment infrastructure.",
+      "locations": [
+        "Bangalore",
+        "Pune",
+        "Mumbai"
+      ],
+      "companySize": "3,000+",
+      "founded": 2015,
+      "roles": [
+        {
+          "title": "Software Engineer",
+          "salaryRange": "₹18 - 26 LPA",
+          "averageSalary": 22,
+          "experience": "0-2 years",
+          "skills": [
+            "Java",
+            "Kotlin",
+            "Spring Boot",
+            "Microservices",
+            "DSA"
+          ],
+          "responsibilities": [
+            "Build payment features",
+            "Develop high-availability systems",
+            "Optimize transaction processing",
+            "Ensure security compliance"
+          ]
+        },
+        {
+          "title": "Senior Software Engineer",
+          "salaryRange": "₹32 - 50 LPA",
+          "averageSalary": 41,
+          "experience": "3-6 years",
+          "skills": [
+            "System Design",
+            "High-scale Architecture",
+            "Kafka",
+            "Redis",
+            "Leadership"
+          ],
+          "responsibilities": [
+            "Design payment infrastructure",
+            "Lead critical projects",
+            "Ensure 99.99% uptime",
+            "Mentor engineering team"
+          ]
+        },
+        {
+          "title": "Backend Engineer",
+          "salaryRange": "₹20 - 30 LPA",
+          "averageSalary": 25,
+          "experience": "2-4 years",
+          "skills": [
+            "Java",
+            "Distributed Systems",
+            "Database Design",
+            "API Development"
+          ],
+          "responsibilities": [
+            "Build scalable APIs",
+            "Optimize database queries",
+            "Implement caching strategies",
+            "Monitor system performance"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Coding Test",
+        "Technical Phone Screen",
+        "Onsite Interviews (2-3 rounds)",
+        "Hiring Manager Round",
+        "Offer"
+      ],
+      "eligibility": {
+        "education": "B.Tech/M.Tech",
+        "cgpa": "7.5+ CGPA",
+        "backlog": "No backlogs",
+        "preferredColleges": [
+          "IIT",
+          "NIT",
+          "BITS",
+          "IIIT",
+          "Top colleges"
+        ]
+      },
+      "difficulty": "Medium-Hard",
+      "selectionRatio": 0.09,
+      "workLifeBalance": 4.0,
+      "innovation": 4.5,
+      "growth": 4.7,
+      "glassdoorRating": 4.2,
+      "benefits": [
+        "Health Insurance",
+        "Stock Options",
+        "Meals",
+        "Gym",
+        "Learning Budget",
+        "WFH"
+      ],
+      "culture": [
+        "High ownership",
+        "Innovation-driven",
+        "Fast execution",
+        "Customer-focused"
+      ],
+      "interviewTips": [
+        "Strong DSA and system design",
+        "Understand payment systems",
+        "Know about UPI architecture",
+        "Prepare for high-scale problems",
+        "Show ownership mentality"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Infosys",
+      "logo": "https://img.logo.dev/infosys.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Service Based",
+      "description": "Infosys is a global leader in next-generation digital services and consulting, helping clients navigate digital transformation across multiple industries.",
+      "locations": [
+        "Bangalore",
+        "Pune",
+        "Hyderabad",
+        "Chennai",
+        "Mysore"
+      ],
+      "companySize": "328,000+",
+      "founded": 1981,
+      "roles": [
+        {
+          "title": "Systems Engineer",
+          "salaryRange": "₹3.6 - 4.8 LPA",
+          "averageSalary": 4.2,
+          "experience": "0-1 years",
+          "skills": [
+            "Java/Python",
+            "SQL",
+            "Web Technologies",
+            "Communication",
+            "Problem Solving"
+          ],
+          "responsibilities": [
+            "Work on client projects under guidance",
+            "Develop and test code modules",
+            "Complete mandatory training programs",
+            "Participate in project documentation"
+          ]
+        },
+        {
+          "title": "Power Programmer / Specialist Programmer",
+          "salaryRange": "₹8.5 - 14 LPA",
+          "averageSalary": 11.0,
+          "experience": "0-3 years",
+          "skills": [
+            "Advanced DSA",
+            "System Design",
+            "Cloud Technologies",
+            "Full Stack Development"
+          ],
+          "responsibilities": [
+            "Work on complex digital projects",
+            "Develop scalable solutions",
+            "Solve challenging technical problems",
+            "Lead technical initiatives"
+          ]
+        },
+        {
+          "title": "Senior Systems Engineer",
+          "salaryRange": "₹7 - 12 LPA",
+          "averageSalary": 9.5,
+          "experience": "3-6 years",
+          "skills": [
+            "Advanced Programming",
+            "Framework Expertise",
+            "Client Communication",
+            "Team Leadership"
+          ],
+          "responsibilities": [
+            "Lead development teams",
+            "Design technical solutions",
+            "Client interaction and requirement analysis",
+            "Mentor junior engineers"
+          ]
+        },
+        {
+          "title": "Technology Analyst",
+          "salaryRange": "₹12 - 20 LPA",
+          "averageSalary": 16.0,
+          "experience": "6-9 years",
+          "skills": [
+            "Solution Architecture",
+            "Multiple Technologies",
+            "Project Management",
+            "Stakeholder Management"
+          ],
+          "responsibilities": [
+            "Lead project delivery",
+            "Architect enterprise solutions",
+            "Manage client relationships",
+            "Drive technical strategy"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Infosys Online Test (Aptitude, Reasoning, English, Pseudo-coding)",
+        "Technical Interview (Problem-solving, Basic Programming)",
+        "HR Interview (Communication, Cultural fit)",
+        "Final Selection and Training Allocation"
+      ],
+      "eligibility": {
+        "education": "B.E/B.Tech/M.E/M.Tech/MCA/M.Sc (CS/IT) within 3 years of graduation",
+        "academicCriteria": "60% or 6.0 CGPA throughout (10th, 12th, Degree)",
+        "backlog": "No active backlogs during selection process",
+        "graduationGap": "Maximum 1-year gap allowed",
+        "note": "Different criteria for Power Programmer/Digital Specialist roles"
+      },
+      "training": {
+        "duration": "12-16 weeks at Mysore/other training centers",
+        "focus": [
+          "Technical skills",
+          "Soft skills",
+          "Domain knowledge",
+          "Client interaction"
+        ],
+        "stipend": "During training period"
+      },
+      "difficulty": "Easy-Medium",
+      "selectionRatio": 0.18,
+      "workLifeBalance": 4.2,
+      "innovation": 4.2,
+      "growth": 4.1,
+      "glassdoorRating": 3.7,
+      "benefits": [
+        "Health Insurance",
+        "Training Programs",
+        "Work from Home",
+        "Travel Opportunities"
+      ],
+      "culture": [
+        "Learning-oriented",
+        "Professional",
+        "Global exposure",
+        "Stable"
+      ],
+      "interviewTips": [
+        "Focus on fundamentals",
+        "Good communication skills",
+        "Aptitude preparation important",
+        "Be aware of latest tech trends",
+        "Show willingness to learn"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "TCS (Tata Consultancy Services)",
+      "logo": "https://img.logo.dev/tcs.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Service Based",
+      "description": "TCS is the world's largest IT services company and part of Tata Group, providing IT services, consulting, and business solutions through its unique Global Network Delivery Model™. Leader in digital transformation with strong focus on AI, cloud, and cognitive business.",
+      "locations": [
+        "Mumbai",
+        "Bangalore",
+        "Chennai",
+        "Pune",
+        "Hyderabad",
+        "Kolkata",
+        "Delhi",
+        "Ahmedabad"
+      ],
+      "companySize": "603,305+",
+      "founded": 1968,
+      "roles": [
+        {
+          "title": "Assistant System Engineer (ASE)",
+          "salaryRange": "₹3.36 - 4.25 LPA",
+          "averageSalary": 3.8,
+          "experience": "0-1 years",
+          "skills": [
+            "Programming Basics",
+            "SQL",
+            "Web Technologies",
+            "Communication",
+            "Problem Solving"
+          ],
+          "responsibilities": [
+            "Complete initial learning program",
+            "Work on assigned project modules",
+            "Follow TCS development standards",
+            "Participate in continuous learning"
+          ]
+        },
+        {
+          "title": "TCS Digital (Digital Software Engineer)",
+          "salaryRange": "₹7.0 - 9.5 LPA",
+          "averageSalary": 8.25,
+          "experience": "0-2 years",
+          "skills": [
+            "Advanced Programming",
+            "Data Structures",
+            "Cloud Technologies",
+            "Agile Methodology",
+            "Full Stack"
+          ],
+          "responsibilities": [
+            "Work on digital transformation projects",
+            "Develop innovative solutions using emerging technologies",
+            "Participate in agile development cycles",
+            "Collaborate with global teams on cutting-edge projects"
+          ]
+        },
+        {
+          "title": "System Engineer",
+          "salaryRange": "₹5.5 - 9.0 LPA",
+          "averageSalary": 7.25,
+          "experience": "2-4 years",
+          "skills": [
+            "Java/Python/.NET",
+            "Frameworks",
+            "Database Management",
+            "Client Interaction",
+            "Team Coordination"
+          ],
+          "responsibilities": [
+            "Develop and maintain application modules",
+            "Coordinate with cross-functional teams",
+            "Client communication and requirement analysis",
+            "Mentor junior team members"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "TCS NQT (National Qualifier Test) - Aptitude, Reasoning, Verbal, Programming",
+        "Technical Interview (Programming concepts, problem-solving)",
+        "Managerial Interview (Situational, behavioral questions)",
+        "HR Discussion (Communication, cultural fit)",
+        "Selection and Initial Learning Program (ILP) allocation"
+      ],
+      "nqtDetails": {
+        "testPattern": [
+          "Numerical Ability",
+          "Verbal Ability",
+          "Reasoning Ability",
+          "Programming Logic",
+          "Coding"
+        ],
+        "validity": "NQT score valid for 2 years across TCS and partner companies",
+        "levels": [
+          "NQT",
+          "NQT Premium",
+          "NQT Advanced"
+        ]
+      },
+      "digitalHiring": {
+        "process": [
+          "TCS Digital Aptitude Test",
+          "Advanced Coding Round",
+          "Technical Interview",
+          "HR Round"
+        ],
+        "focus": [
+          "AI/ML",
+          "Cloud",
+          "IoT",
+          "Blockchain",
+          "Advanced Programming"
+        ],
+        "competitions": [
+          "TCS CodeVita",
+          "TCS EngiNX",
+          "TCS HackQuest"
+        ]
+      },
+      "eligibility": {
+        "education": "Full-time B.E/B.Tech/M.E/M.Tech/MCA/M.Sc/M.Com/M.A/MBA",
+        "academicCriteria": "Minimum 60% or 6.0 CGPA in 10th, 12th, Diploma, Degree and Post-Graduation",
+        "backlog": "No active backlogs at time of interview",
+        "gapCriteria": "Maximum 2-year gap in education allowed",
+        "graduationYear": "2023, 2024, 2025 graduates eligible",
+        "note": "Different criteria for TCS Digital roles - higher academic standards and coding skills required"
+      },
+      "difficulty": "Easy-Medium",
+      "selectionRatio": 0.22,
+      "workLifeBalance": 4.3,
+      "innovation": 4.3,
+      "growth": 4.2,
+      "stability": 4.8,
+      "glassdoorRating": 4.0,
+      "benefits": [
+        "Health Insurance for Family",
+        "TCS Ultimatix Learning Portal",
+        "Tata Group Employee Benefits",
+        "Comprehensive Training Programs",
+        "Global Opportunities",
+        "Retirement Benefits Plan",
+        "On-site Gym and Sports Facilities",
+        "Employee Welfare Schemes"
+      ],
+      "culture": [
+        "Employee-first",
+        "Diverse and inclusive",
+        "Learning culture",
+        "Stable and secure",
+        "Tata Group values and ethics",
+        "Strong process orientation",
+        "Global mobility opportunities"
+      ],
+      "interviewTips": [
+        "Strong aptitude and reasoning preparation",
+        "Basic programming knowledge in any language",
+        "Good communication skills essential",
+        "Understand TCS and Tata Group values",
+        "Be prepared for situational questions",
+        "Show willingness to learn and adapt",
+        "Practice TCS NQT previous year papers"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Wipro",
+      "logo": "https://img.logo.dev/wipro.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Service Based",
+      "description": "Wipro is a leading global information technology, consulting and business solutions company, currently undergoing strategic transformation with focus on AI, cloud, and cybersecurity. Part of Wipro Enterprises with strong presence across multiple industries.",
+      "currentContext": "Undergoing strategic restructuring under new CEO, focusing on large deals and cost optimization. Heavy investment in AI, cloud, and cybersecurity capabilities.",
+      "locations": [
+        "Bangalore",
+        "Hyderabad",
+        "Pune",
+        "Chennai",
+        "Noida",
+        "Kolkata"
+      ],
+      "companySize": "240,000+",
+      "founded": 1945,
+      "roles": [
+        {
+          "title": "Project Engineer",
+          "salaryRange": "₹3.5 - 4.5 LPA",
+          "averageSalary": 4.0,
+          "experience": "0-1 years",
+          "skills": [
+            "Java/Python",
+            "SQL",
+            "Web Technologies",
+            "Communication",
+            "Problem Solving"
+          ],
+          "responsibilities": [
+            "Complete Wipro's onboarding training",
+            "Work on assigned client projects",
+            "Learn and apply development standards",
+            "Collaborate with team members"
+          ]
+        },
+        {
+          "title": "Wipro Turbo Hiring (Specialist)",
+          "salaryRange": "₹6.5 - 10 LPA",
+          "averageSalary": 8.25,
+          "experience": "0-3 years",
+          "skills": [
+            "Advanced Programming",
+            "Data Structures",
+            "Cloud Technologies",
+            "Full Stack Development",
+            "Agile"
+          ],
+          "responsibilities": [
+            "Work on digital transformation projects",
+            "Develop solutions using emerging technologies",
+            "Participate in agile development processes",
+            "Solve complex technical challenges"
+          ]
+        },
+        {
+          "title": "Senior Project Engineer",
+          "salaryRange": "₹6 - 10 LPA",
+          "averageSalary": 8.0,
+          "experience": "3-6 years",
+          "skills": [
+            "Advanced Programming",
+            "Framework Expertise",
+            "Client Communication",
+            "Team Leadership",
+            "Design Patterns"
+          ],
+          "responsibilities": [
+            "Lead development activities",
+            "Design technical solutions",
+            "Mentor junior engineers",
+            "Client interaction and requirement analysis"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Assessment (Aptitude, Logical, Verbal, Essay Writing)",
+        "Technical Interview (Programming concepts, problem-solving)",
+        "HR Interview (Communication, cultural fit, situational questions)",
+        "Final Selection and Offer"
+      ],
+      "hiringPrograms": [
+        "Wipro Elite National Talent Hunt (NLTH)",
+        "Wipro Turbo Hiring (Premium digital roles)",
+        "Wipro WILP (Work Integrated Learning Program)",
+        "Lateral Hiring for experienced professionals"
+      ],
+      "training": {
+        "duration": "8-12 weeks initial training",
+        "focus": [
+          "Technical skills",
+          "Domain knowledge",
+          "Soft skills",
+          "Client orientation"
+        ],
+        "locations": [
+          "Wipro Development Centers across India"
+        ]
+      },
+      "eligibility": {
+        "education": "B.E/B.Tech/M.E/M.Tech/MCA/M.Sc (CS/IT) within 3 years of graduation",
+        "academicCriteria": "60% or 6.0 CGPA throughout (10th, 12th, Degree) with no gaps in education",
+        "backlog": "No active backlogs at time of selection process",
+        "graduationYear": "2023, 2024, 2025 graduates eligible",
+        "note": "Stricter criteria for Wipro Turbo roles - higher academic performance and strong coding skills required"
+      },
+      "difficulty": "Easy-Medium",
+      "selectionRatio": 0.18,
+      "workLifeBalance": 4.0,
+      "innovation": 4.0,
+      "growth": 3.7,
+      "stability": 4.2,
+      "glassdoorRating": 3.9,
+      "benefits": [
+        "Health Insurance for Family",
+        "Wipro Employee Stock Purchase Plan",
+        "Comprehensive Training Programs",
+        "Wipro Learning Academy Access",
+        "Flexible Work Options",
+        "Global Exposure Opportunities",
+        "On-site Facilities (Cafeteria, Gym)",
+        "Retirement Benefits"
+      ],
+      "culture": [
+        "Values-driven (Spirit of Wipro)",
+        "Inclusive and diverse",
+        "Learning-oriented",
+        "Professional environment",
+        "Undergoing transformation",
+        "Client-focused"
+      ],
+      "interviewTips": [
+        "Strong aptitude and logical reasoning preparation",
+        "Good communication skills essential",
+        "Basic programming concepts important",
+        "Be prepared for essay writing in online test",
+        "Understand Wipro's values and culture",
+        "Practice situational and behavioral questions",
+        "For Turbo roles: strong DSA and problem-solving skills"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Accenture",
+      "logo": "https://img.logo.dev/accenture.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Service Based",
+      "description": "Accenture is a global professional services company with leading capabilities in digital, cloud and security. With unmatched experience and specialized skills across more than 40 industries, Accenture offers Strategy and Consulting, Technology, Operations, and Industry X services.",
+      "locations": [
+        "Bangalore",
+        "Mumbai",
+        "Hyderabad",
+        "Chennai",
+        "Pune",
+        "Gurgaon",
+        "Kolkata"
+      ],
+      "companySize": "738,000+ globally, 300,000+ India",
+      "founded": 1989,
+      "roles": [
+        {
+          "title": "Associate Software Engineer (ASE)",
+          "salaryRange": "₹4.5 - 5.8 LPA",
+          "averageSalary": 5.15,
+          "experience": "0-1 years",
+          "skills": [
+            "Java/Python/.NET",
+            "SQL",
+            "Web Technologies",
+            "Agile Methodology",
+            "Problem Solving"
+          ],
+          "responsibilities": [
+            "Develop and test application components",
+            "Follow Accenture development standards",
+            "Participate in training and certifications",
+            "Collaborate with cross-functional teams"
+          ]
+        },
+        {
+          "title": "Advanced Associate Software Engineer (AASE)",
+          "salaryRange": "₹6.5 - 8.5 LPA",
+          "averageSalary": 7.5,
+          "experience": "0-2 years",
+          "skills": [
+            "Advanced Programming",
+            "Cloud Basics",
+            "DevOps",
+            "Full Stack Development",
+            "Design Patterns"
+          ],
+          "responsibilities": [
+            "Work on complex application development",
+            "Implement cloud-native solutions",
+            "Participate in agile ceremonies",
+            "Mentor junior associates"
+          ]
+        },
+        {
+          "title": "Software Engineering Lead",
+          "salaryRange": "₹12 - 20 LPA",
+          "averageSalary": 16.0,
+          "experience": "4-7 years",
+          "skills": [
+            "Solution Architecture",
+            "Cloud Technologies",
+            "Team Leadership",
+            "Client Management",
+            "Agile Coaching"
+          ],
+          "responsibilities": [
+            "Lead development teams and projects",
+            "Design technical solutions and architecture",
+            "Client interaction and requirement analysis",
+            "Mentor and coach team members"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Assessment (Cognitive, Technical, Coding)",
+        "Technical Interview 1 (Problem-solving, Programming concepts)",
+        "Technical Interview 2 (System Design, Scenario-based questions)",
+        "HR Interview (Communication, Cultural fit, Career aspirations)"
+      ],
+      "hiringPrograms": [
+        "Campus Hiring (ASE, AASE roles)",
+        "Lateral Hiring (Experienced professionals)",
+        "Accenture Innovation Challenge",
+        "Advanced Technology Centers (ATCI) specific hiring"
+      ],
+      "advancedTechnologyCenters": {
+        "focus": [
+          "AI/ML",
+          "Cloud",
+          "Security",
+          "Data & Analytics",
+          "IoT",
+          "Blockchain"
+        ],
+        "locations": [
+          "Bangalore",
+          "Hyderabad",
+          "Pune",
+          "Chennai",
+          "Mumbai",
+          "Gurgaon"
+        ],
+        "note": "ATCI drives innovation and delivers cutting-edge solutions to global clients"
+      },
+      "trainingDevelopment": {
+        "platform": "Accenture Learning Portal",
+        "offerings": [
+          "Technical certifications",
+          "Soft skills training",
+          "Leadership development",
+          "Domain specializations"
+        ],
+        "investment": "$1 billion annually in employee training globally"
+      },
+      "eligibility": {
+        "education": "B.E/B.Tech/M.E/M.Tech/MCA/M.Sc/M.Com/MA/MBA (All streams considered)",
+        "academicCriteria": "65% or 6.5 CGPA throughout (10th, 12th, Degree) with no active backlogs",
+        "graduationYear": "2023, 2024, 2025 graduates eligible",
+        "gapCriteria": "Maximum 1-year gap in education allowed",
+        "note": "Strong communication skills and learning agility are crucial differentiators"
+      },
+      "difficulty": "Medium",
+      "selectionRatio": 0.12,
+      "workLifeBalance": 4.1,
+      "innovation": 4.5,
+      "growth": 4.6,
+      "stability": 4.3,
+      "glassdoorRating": 4.2,
+      "benefits": [
+        "Comprehensive Health Insurance for family",
+        "Accenture Learning Portal with 20,000+ courses",
+        "Global Career Opportunities and mobility",
+        "Flexible Work Arrangements (Hybrid model)",
+        "Performance Bonus and Annual Incentives",
+        "Employee Stock Purchase Plan",
+        "Wellness Programs and Mental Health support",
+        "Certification and Higher Education support",
+        "Parental Leave and Childcare support",
+        "Retirement Benefits and Financial planning"
+      ],
+      "culture": [
+        "Inclusion & Diversity focused",
+        "Collaborative and team-oriented",
+        "Innovation and continuous learning",
+        "Client value creation",
+        "Corporate citizenship and sustainability",
+        "Meritocratic career progression"
+      ],
+      "interviewTips": [
+        "Strong problem-solving and analytical thinking",
+        "Excellent communication and interpersonal skills",
+        "Understanding of Accenture's business and service offerings",
+        "Prepare for case studies and scenario-based questions",
+        "Show learning agility and adaptability to change",
+        "Demonstrate client-centric mindset and business acumen",
+        "Be ready to discuss digital trends and technologies"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Cognizant",
+      "logo": "https://img.logo.dev/cognizant.com?token=pk_NpcvBgjSR-GcVzriEETDQQ&retina=true",
+      "category": "Service Based",
+      "description": "Cognizant is a leading professional services company focused on helping clients modernize technology, reimagine processes and transform experiences in the digital era. Strong emphasis on digital business, cloud, and AI-driven solutions.",
+      "currentContext": "Undergoing strategic transformation with focus on digital services, cloud, and data/AI. Recently implemented new operating model and cost optimization measures.",
+      "locations": [
+        "Chennai",
+        "Bangalore",
+        "Pune",
+        "Hyderabad",
+        "Kolkata",
+        "Coimbatore",
+        "Gurgaon"
+      ],
+      "companySize": "344,400+ globally, 200,000+ India",
+      "founded": 1994,
+      "roles": [
+        {
+          "title": "Programmer Analyst Trainee",
+          "salaryRange": "₹4.0 - 5.2 LPA",
+          "averageSalary": 4.6,
+          "experience": "0-1 years",
+          "skills": [
+            "Java/.NET/Python",
+            "SQL",
+            "Web Technologies",
+            "Problem Solving",
+            "Communication"
+          ],
+          "responsibilities": [
+            "Complete Cognizant Academy training",
+            "Work on assigned client projects",
+            "Learn and apply development methodologies",
+            "Collaborate with team members"
+          ]
+        },
+        {
+          "title": "Cognizant Digital Engineer",
+          "salaryRange": "₹7.5 - 12 LPA",
+          "averageSalary": 9.75,
+          "experience": "0-3 years",
+          "skills": [
+            "Cloud Technologies",
+            "AI/ML",
+            "Full Stack Development",
+            "Agile",
+            "DevOps"
+          ],
+          "responsibilities": [
+            "Work on digital transformation projects",
+            "Develop solutions using emerging technologies",
+            "Implement cloud-native applications",
+            "Participate in innovation initiatives"
+          ]
+        },
+        {
+          "title": "Associate - Projects",
+          "salaryRange": "₹8 - 13 LPA",
+          "averageSalary": 10.5,
+          "experience": "3-6 years",
+          "skills": [
+            "Advanced Programming",
+            "Solution Design",
+            "Client Management",
+            "Team Leadership",
+            "Agile Methodology"
+          ],
+          "responsibilities": [
+            "Lead development teams and projects",
+            "Design and implement technical solutions",
+            "Client interaction and requirement analysis",
+            "Mentor junior team members"
+          ]
+        }
+      ],
+      "hiringProcess": [
+        "Online Assessment (Aptitude, Logical, Verbal, Coding)",
+        "Technical Interview 1 (Programming concepts, problem-solving)",
+        "Technical Interview 2 (Domain knowledge, scenario-based questions)",
+        "HR Interview (Communication, cultural fit, career goals)"
+      ],
+      "hiringPrograms": [
+        "Campus Hiring (Programmer Analyst Trainee)",
+        "Cognizant Digital hiring",
+        "Lateral Hiring for experienced professionals",
+        "Cognizant Academy direct entry"
+      ],
+      "digitalFocus": {
+        "keyAreas": [
+          "Cloud",
+          "Data & AI",
+          "Digital Engineering",
+          "Internet of Things",
+          "Intelligent Process Automation"
+        ],
+        "initiatives": [
+          "Cognizant Digital Business",
+          "Cognizant Cloud",
+          "Cognizant AI Studio"
+        ]
+      },
+      "eligibility": {
+        "education": "B.E/B.Tech/M.E/M.Tech/MCA/M.Sc (CS/IT) within 3 years of graduation",
+        "academicCriteria": "60% or 6.0 CGPA throughout (10th, 12th, Degree) with no active backlogs",
+        "graduationYear": "2023, 2024, 2025 graduates eligible",
+        "gapCriteria": "Maximum 1-year gap in education allowed",
+        "note": "Higher criteria for Digital Engineer roles - strong coding skills and academic performance required"
+      },
+      "difficulty": "Easy-Medium",
+      "selectionRatio": 0.15,
+      "workLifeBalance": 4.0,
+      "innovation": 4.2,
+      "growth": 3.8,
+      "stability": 4.0,
+      "glassdoorRating": 4.0,
+      "benefits": [
+        "Comprehensive Health Insurance for employee and family",
+        "Cognizant Academy - Extensive learning and development",
+        "Flexible Work Arrangements (Hybrid model)",
+        "Global Career Opportunities",
+        "Performance-based Incentives",
+        "Employee Stock Purchase Plan",
+        "Wellness Programs and Mental Health support",
+        "Certification and Skill Development support",
+        "Retirement Benefits and Financial planning"
+      ],
+      "culture": [
+        "Client-focused and collaborative",
+        "Inclusive and diverse workforce",
+        "Continuous learning and innovation",
+        "Performance-driven culture",
+        "Undergoing strategic transformation"
+      ],
+      "interviewTips": [
+        "Strong fundamentals in programming and problem-solving",
+        "Good aptitude and logical reasoning preparation",
+        "Excellent communication and interpersonal skills",
+        "Understanding of digital trends and technologies",
+        "Be prepared for scenario-based technical questions",
+        "Show willingness to learn and adapt to new technologies",
+        "Demonstrate client-centric approach in responses"
+      ]
+    }
+  ]
+}

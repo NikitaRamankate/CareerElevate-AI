@@ -1,0 +1,445 @@
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/bricolage-grotesque";
+@import "lenis/dist/lenis.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Shadcn/Radix semantic variables aligned to monochrome editorial theme */
+  --background: 0 0% 98%;
+  --foreground: 0 0% 4%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 4%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 4%;
+  --primary: 0 0% 4%;
+  --primary-foreground: 0 0% 98%;
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 9%;
+  --muted: 0 0% 96%;
+  --muted-foreground: 0 0% 45%;
+  --accent: 0 0% 94%;
+  --accent-foreground: 0 0% 9%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 0 0% 90%;
+  --input: 0 0% 90%;
+  --ring: 0 0% 4%;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    background: #fafafa;
+    color: #0a0a0a;
+    font-family: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background: #fafafa;
+    color: #0a0a0a;
+  }
+
+  h1, h2, h3 {
+    font-family: "Bricolage Grotesque Variable", "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+::selection {
+  background: #0a0a0a;
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid #0a0a0a;
+  outline-offset: 3px;
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .line-clamp-3 {
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-5 py-2.5 text-sm font-medium whitespace-nowrap cursor-pointer select-none;
+    transition: transform 0.2s var(--ease-out-expo), background-color 0.2s, border-color 0.2s, color 0.2s, opacity 0.2s;
+  }
+  .btn:active:not(:disabled) {
+    transform: scale(0.97);
+  }
+  .btn:disabled {
+    @apply opacity-50 cursor-not-allowed;
+  }
+  .btn-lg {
+    @apply px-7 py-3.5 text-base;
+  }
+  .btn-sm {
+    @apply px-4 py-2 text-xs;
+  }
+  .btn-primary {
+    @apply bg-ink text-white;
+  }
+  .btn-primary:hover:not(:disabled) {
+    @apply bg-ink-soft;
+  }
+  .btn-secondary {
+    @apply border border-line bg-white text-ink;
+  }
+  .btn-secondary:hover:not(:disabled) {
+    @apply border-ink;
+  }
+  .btn-ghost {
+    @apply text-graphite;
+  }
+  .btn-ghost:hover:not(:disabled) {
+    @apply text-ink bg-black/5;
+  }
+
+  .label {
+    @apply block text-sm font-medium text-ink;
+  }
+  .field {
+    @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-ink outline-none placeholder:text-mute;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .field:focus {
+    @apply border-ink;
+    box-shadow: 0 0 0 4px rgb(10 10 10 / 0.06);
+  }
+
+  .pm-card {
+    @apply rounded-[20px] border border-line bg-white;
+  }
+  .card-hover {
+    transition: border-color 0.25s, transform 0.35s var(--ease-out-expo), box-shadow 0.35s var(--ease-out-expo);
+  }
+  .card-hover:hover {
+    @apply border-ink;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px -16px rgb(10 10 10 / 0.25);
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border border-line bg-white px-2.5 py-0.5 text-xs text-graphite;
+  }
+  .chip-ink {
+    @apply border-ink bg-ink text-white;
+  }
+
+  .skeleton {
+    @apply rounded-lg bg-neutral-100;
+    background-image: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.8), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 1.4s linear infinite;
+  }
+
+  /* ── Jobs & Tracker ─────────────────────────────── */
+  .search-bar {
+    @apply flex flex-wrap items-center gap-2 rounded-full border border-line bg-white py-2 pr-2 pl-5 mb-6 max-sm:rounded-[20px] max-sm:p-3 max-sm:pl-4;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .search-bar:focus-within {
+    @apply border-ink;
+    box-shadow: 0 0 0 4px rgb(10 10 10 / 0.06);
+  }
+  .search-icon {
+    @apply shrink-0 text-mute;
+  }
+  .search-bar input {
+    @apply min-w-0 flex-1 border-0 bg-transparent py-2 text-ink outline-none placeholder:text-mute;
+  }
+  .search-bar input.search-separator {
+    @apply border-l border-line pl-4 max-sm:basis-full max-sm:border-t max-sm:border-l-0 max-sm:pt-3 max-sm:pl-0;
+  }
+  .search-bar .btn {
+    @apply max-sm:w-full;
+  }
+  .search-bar input:focus-visible {
+    outline: none;
+  }
+  .jobs-error {
+    @apply mb-4 text-sm text-red-700;
+  }
+  .jobs-grid {
+    @apply grid w-full grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3;
+  }
+  .job-card {
+    @apply flex min-w-0 flex-col gap-3 overflow-hidden p-5;
+  }
+  .job-card-header {
+    @apply flex min-w-0 items-start gap-3;
+  }
+  .job-card-icon {
+    @apply flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-ink text-white;
+  }
+  .job-card-meta {
+    @apply min-w-0 overflow-hidden;
+  }
+  .job-card-title {
+    @apply m-0 truncate font-sans text-base font-semibold text-ink;
+    letter-spacing: -0.01em;
+  }
+  .job-card-company {
+    @apply mt-0.5 truncate text-sm text-graphite;
+  }
+  .job-card-details {
+    @apply flex flex-wrap gap-2;
+  }
+  .job-card-desc {
+    @apply m-0 text-[0.825rem] leading-relaxed text-graphite line-clamp-3 break-words;
+  }
+  .job-card-actions {
+    @apply mt-auto flex flex-wrap gap-2 pt-2;
+  }
+  .job-card-skeleton {
+    pointer-events: none;
+  }
+  .skel-line {
+    @apply mb-2 h-3.5;
+  }
+  .skel-title { width: 65%; }
+  .skel-company { width: 45%; }
+  .skel-desc { width: 90%; }
+  .skel-desc-short { width: 70%; }
+  .skel-btn {
+    @apply h-8 w-20 rounded-full;
+  }
+  .jobs-empty {
+    @apply col-span-full px-4 py-16 text-center text-graphite;
+  }
+  .jobs-empty p:first-child {
+    @apply font-medium text-ink;
+  }
+}
+
+/* ── Shared Motion ────────────────────────────────── */
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+@keyframes page-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes rise {
+  from { transform: translateY(110%); }
+  to { transform: none; }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(12px) scale(0.97); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes toast-out {
+  to { opacity: 0; transform: translateX(24px); }
+}
+@keyframes settle {
+  from { opacity: 0; transform: scale(1.08); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.page-enter {
+  animation: page-in 0.55s var(--ease-out-expo) backwards;
+}
+.fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.75s var(--ease-out-expo), transform 0.75s var(--ease-out-expo);
+  transition-delay: calc(var(--i, 0) * 70ms);
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+.rise-line {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.12em;
+  margin-bottom: -0.12em;
+}
+.rise-line > span {
+  display: inline-block;
+  animation: rise 0.9s var(--ease-out-expo) both;
+  animation-delay: calc(var(--i, 0) * 70ms + 80ms);
+}
+.settle {
+  animation: settle 1.2s var(--ease-out-expo) both;
+}
+.overlay {
+  animation: fade-in 0.25s ease both;
+}
+.dialog {
+  animation: pop-in 0.35s var(--ease-out-expo) both;
+}
+.toast {
+  animation: toast-in 0.4s var(--ease-out-expo) both;
+}
+.toast.is-leaving {
+  animation: toast-out 0.3s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Note: PrepMate pages use `.card` with rounded-[20px] border bg-white.
+   Keep `.card` compatible without clashing with Career Elevate's Card component. */
+.card {
+  @apply rounded-[20px] border border-line bg-white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+/* ── Dark mode support (toggled via .dark on <html>) ─── */
+html.dark {
+  background: #0a0a0a;
+  color: #f5f5f5;
+  color-scheme: dark;
+}
+html.dark body {
+  background: #0a0a0a;
+  color: #f5f5f5;
+}
+html.dark .bg-paper {
+  background-color: #0a0a0a !important;
+}
+html.dark .bg-white,
+html.dark .bg-white\/95,
+html.dark .bg-white\/90 {
+  background-color: #141414 !important;
+}
+html.dark .bg-neutral-50,
+html.dark .bg-neutral-100 {
+  background-color: #1f1f1f !important;
+}
+html.dark .card,
+html.dark .pm-card {
+  background-color: #141414;
+  border-color: #2a2a2a;
+}
+html.dark .card-hover:hover {
+  border-color: #f5f5f5;
+}
+html.dark .border-line,
+html.dark .border-line\/70 {
+  border-color: #2a2a2a !important;
+}
+html.dark .divide-line > :not([hidden]) ~ :not([hidden]) {
+  border-color: #2a2a2a !important;
+}
+html.dark .text-ink {
+  color: #f5f5f5 !important;
+}
+html.dark .text-graphite {
+  color: #a3a3a3 !important;
+}
+html.dark .text-mute {
+  color: #8a8a8a !important;
+}
+html.dark .field,
+html.dark .search-bar {
+  background-color: #141414;
+  border-color: #2a2a2a;
+  color: #f5f5f5;
+}
+html.dark .search-bar input {
+  color: #f5f5f5;
+}
+html.dark .chip {
+  background-color: #1a1a1a;
+  border-color: #303030;
+  color: #d4d4d4;
+}
+html.dark .chip-ink {
+  background-color: #f5f5f5;
+  border-color: #f5f5f5;
+  color: #0a0a0a;
+}
+html.dark .btn-primary {
+  background-color: #f5f5f5;
+  color: #0a0a0a;
+}
+html.dark .btn-primary:hover:not(:disabled) {
+  background-color: #e5e5e5;
+}
+html.dark .btn-secondary {
+  background-color: #1a1a1a;
+  border-color: #333333;
+  color: #f5f5f5;
+}
+html.dark .btn-secondary:hover:not(:disabled) {
+  border-color: #f5f5f5;
+}
+html.dark .btn-ghost {
+  color: #a3a3a3;
+}
+html.dark .btn-ghost:hover:not(:disabled) {
+  background-color: rgb(255 255 255 / 0.08);
+  color: #f5f5f5;
+}
+html.dark .bg-ink {
+  background-color: #1f1f1f !important;
+}
+html.dark img[src="/logo.svg"] {
+  filter: invert(0);
+}
